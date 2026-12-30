@@ -23,13 +23,13 @@ const WORKS = {
     { art: "works2/w-07.jpg", pattern: "works2/d-07.jpg" },
     { art: "works2/w-08.jpg", pattern: "works2/d-08.jpg" },
     { art: "works2/w-09.jpg", pattern: "works2/d-09.jpg" },
-    { art: "works2/w-10.jpg", pattern: "works2/d-10.jpg" },
+    
    ]
 };
 // 작품 넣는 회색 빈 칸 갯수 많을 때는 더 늘리기
 const MIN_CARDS = {
   work1: 8,
-  work2: 10
+  work2: 9
 };
  
 
